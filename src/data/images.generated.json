@@ -1,0 +1,508 @@
+{
+  "aguasol-agave-band": {
+    "w": 9600,
+    "h": 2053,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "alpha": false
+  },
+  "aguasol-bandanas": {
+    "w": 1119,
+    "h": 347,
+    "widths": [
+      480,
+      800,
+      1119
+    ],
+    "alpha": true
+  },
+  "aguasol-bolo-ties": {
+    "w": 587,
+    "h": 577,
+    "widths": [
+      480,
+      587
+    ],
+    "alpha": true
+  },
+  "aguasol-bottle-openers": {
+    "w": 338,
+    "h": 419,
+    "widths": [
+      338
+    ],
+    "alpha": true
+  },
+  "aguasol-charms": {
+    "w": 554,
+    "h": 491,
+    "widths": [
+      480,
+      554
+    ],
+    "alpha": true
+  },
+  "aguasol-compacts": {
+    "w": 981,
+    "h": 238,
+    "widths": [
+      480,
+      800,
+      981
+    ],
+    "alpha": true
+  },
+  "aguasol-golf-balls": {
+    "w": 674,
+    "h": 440,
+    "widths": [
+      480,
+      674
+    ],
+    "alpha": true
+  },
+  "aguasol-keychains": {
+    "w": 495,
+    "h": 481,
+    "widths": [
+      480,
+      495
+    ],
+    "alpha": true
+  },
+  "aguasol-stickers": {
+    "w": 751,
+    "h": 635,
+    "widths": [
+      480,
+      751
+    ],
+    "alpha": true
+  },
+  "aguasol-stirrers": {
+    "w": 253,
+    "h": 377,
+    "widths": [
+      253
+    ],
+    "alpha": true
+  },
+  "aguasol-sun-mark": {
+    "w": 276,
+    "h": 279,
+    "widths": [
+      276
+    ],
+    "alpha": true
+  },
+  "aguasol-tee-embroidered": {
+    "w": 350,
+    "h": 424,
+    "widths": [
+      350
+    ],
+    "alpha": true
+  },
+  "aguasol-tees": {
+    "w": 727,
+    "h": 434,
+    "widths": [
+      480,
+      727
+    ],
+    "alpha": true
+  },
+  "aguasol-wine-stoppers": {
+    "w": 1036,
+    "h": 304,
+    "widths": [
+      480,
+      800,
+      1036
+    ],
+    "alpha": true
+  },
+  "aguasol-wordmark": {
+    "w": 651,
+    "h": 144,
+    "widths": [
+      480,
+      651
+    ],
+    "alpha": true
+  },
+  "apparel-cap-black": {
+    "w": 715,
+    "h": 545,
+    "widths": [
+      480,
+      715
+    ],
+    "alpha": true
+  },
+  "apparel-cap-hearts": {
+    "w": 1920,
+    "h": 1080,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      1920
+    ],
+    "alpha": false
+  },
+  "apparel-tee-cream": {
+    "w": 764,
+    "h": 748,
+    "widths": [
+      480,
+      764
+    ],
+    "alpha": true
+  },
+  "apparel-tee-green": {
+    "w": 969,
+    "h": 943,
+    "widths": [
+      480,
+      800,
+      969
+    ],
+    "alpha": true
+  },
+  "apparel-tee-growth": {
+    "w": 931,
+    "h": 822,
+    "widths": [
+      480,
+      800,
+      931
+    ],
+    "alpha": true
+  },
+  "apparel-tee-heart": {
+    "w": 488,
+    "h": 442,
+    "widths": [
+      480,
+      488
+    ],
+    "alpha": true
+  },
+  "apparel-tee-progress": {
+    "w": 575,
+    "h": 612,
+    "widths": [
+      480,
+      575
+    ],
+    "alpha": true
+  },
+  "apparel-tee-ripe": {
+    "w": 513,
+    "h": 473,
+    "widths": [
+      480,
+      513
+    ],
+    "alpha": true
+  },
+  "apparel-tee-tictactoe": {
+    "w": 992,
+    "h": 1056,
+    "widths": [
+      480,
+      800,
+      992
+    ],
+    "alpha": true
+  },
+  "apparel-tee-xo": {
+    "w": 960,
+    "h": 1088,
+    "widths": [
+      480,
+      800,
+      960
+    ],
+    "alpha": true
+  },
+  "brat-cover": {
+    "w": 1106,
+    "h": 621,
+    "widths": [
+      480,
+      800,
+      1106
+    ],
+    "alpha": true
+  },
+  "brat-tracklist": {
+    "w": 1106,
+    "h": 624,
+    "widths": [
+      480,
+      800,
+      1106
+    ],
+    "alpha": true
+  },
+  "cookingina-board": {
+    "w": 495,
+    "h": 703,
+    "widths": [
+      480,
+      495
+    ],
+    "alpha": true
+  },
+  "cookingina-menus": {
+    "w": 343,
+    "h": 160,
+    "widths": [
+      343
+    ],
+    "alpha": true
+  },
+  "cookingina-prototype": {
+    "w": 482,
+    "h": 649,
+    "widths": [
+      480,
+      482
+    ],
+    "alpha": true
+  },
+  "cookingina-screens-a": {
+    "w": 554,
+    "h": 245,
+    "widths": [
+      480,
+      554
+    ],
+    "alpha": true
+  },
+  "cookingina-screens-b": {
+    "w": 449,
+    "h": 161,
+    "widths": [
+      449
+    ],
+    "alpha": false
+  },
+  "ecotech-ecoshop": {
+    "w": 564,
+    "h": 251,
+    "widths": [
+      480,
+      564
+    ],
+    "alpha": false
+  },
+  "ecotech-pages": {
+    "w": 788,
+    "h": 227,
+    "widths": [
+      480,
+      788
+    ],
+    "alpha": false
+  },
+  "ecotech-process": {
+    "w": 564,
+    "h": 274,
+    "widths": [
+      480,
+      564
+    ],
+    "alpha": false
+  },
+  "ecotech-prototype": {
+    "w": 1168,
+    "h": 807,
+    "widths": [
+      480,
+      800,
+      1168
+    ],
+    "alpha": false
+  },
+  "ecotech-screens": {
+    "w": 1175,
+    "h": 873,
+    "widths": [
+      480,
+      800,
+      1175
+    ],
+    "alpha": true
+  },
+  "kioscorp-dashboard": {
+    "w": 1031,
+    "h": 578,
+    "widths": [
+      480,
+      800,
+      1031
+    ],
+    "alpha": true
+  },
+  "kioscorp-prototype": {
+    "w": 1268,
+    "h": 621,
+    "widths": [
+      480,
+      800,
+      1200,
+      1268
+    ],
+    "alpha": true
+  },
+  "kioscorp-screens": {
+    "w": 1277,
+    "h": 739,
+    "widths": [
+      480,
+      800,
+      1200,
+      1277
+    ],
+    "alpha": false
+  },
+  "kioscorp-welcome": {
+    "w": 853,
+    "h": 233,
+    "widths": [
+      480,
+      800,
+      853
+    ],
+    "alpha": true
+  },
+  "luzon-cover": {
+    "w": 440,
+    "h": 622,
+    "widths": [
+      440
+    ],
+    "alpha": true
+  },
+  "luzon-spread": {
+    "w": 440,
+    "h": 624,
+    "widths": [
+      440
+    ],
+    "alpha": true
+  },
+  "portrait-graduation": {
+    "w": 1676,
+    "h": 2400,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      1676
+    ],
+    "alpha": false
+  },
+  "portrait-headshot": {
+    "w": 1980,
+    "h": 1878,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      1980
+    ],
+    "alpha": true
+  },
+  "portrait-hero-studio": {
+    "w": 1600,
+    "h": 2400,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "alpha": false
+  },
+  "portrait-hero": {
+    "w": 1563,
+    "h": 1811,
+    "widths": [
+      480,
+      800,
+      1200,
+      1563
+    ],
+    "alpha": true
+  },
+  "web-cj-car-rentals": {
+    "w": 1897,
+    "h": 862,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      1897
+    ],
+    "alpha": false
+  },
+  "web-golden-nest": {
+    "w": 1577,
+    "h": 801,
+    "widths": [
+      480,
+      800,
+      1200,
+      1577
+    ],
+    "alpha": true
+  },
+  "web-jcj-tax": {
+    "w": 1447,
+    "h": 777,
+    "widths": [
+      480,
+      800,
+      1200,
+      1447
+    ],
+    "alpha": false
+  },
+  "web-michelle-barratt": {
+    "w": 1901,
+    "h": 870,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      1901
+    ],
+    "alpha": true
+  },
+  "web-redeemed": {
+    "w": 1898,
+    "h": 788,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      1898
+    ],
+    "alpha": true
+  }
+}
